@@ -154,15 +154,16 @@
             }
         }
     </style>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
 </head>
 
 <body>
 
-    <div class="kepala">
+    <div data-aos="fade-down" class="kepala">
         <h1>Header</h1>
     </div>
 
-    <div class="menu">
+    <div data-aos="fade-down" class="menu">
         <ul>
             <li><a href="#">Beranda</a></li>
             <li><a href="#">Profil</a></li>
@@ -172,7 +173,7 @@
         </ul>
     </div>
 
-    <div class="samping">
+    <div data-aos="fade-right" class="samping">
         <h3>Tentang Penulis</h3>
 
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Et7H0iNVyxui2k02Ng8bE0yFwUyT9Wy08E-YQU5L8eyHPTIhxn-eFqXZ&s=10"
@@ -186,13 +187,21 @@
         </p>
     </div>
 
-    <div class="tengah">
+    <div data-aos="fade-left" class="tengah">
         <h3>Konten</h3>
     </div>
 
-    <div class="kaki">
+    <div data-aos="fade-up" class="kaki">
         <h3>Footer</h3>
     </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1500,
+            offset: 0
+        });
+    </script>
 
 </body>
 </html>
